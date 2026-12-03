@@ -1,9 +1,9 @@
 # Shadow scorecard
 
-Updated 2026-12-02 10:03 UTC. **UNVALIDATED MODEL — TRADE SMALL**
+Updated 2026-12-03 10:01 UTC. **UNVALIDATED MODEL — TRADE SMALL**
 
 ```
-Settled 0 markets, 110 still open (110 tickers checked).
+Settled 100 markets, 10 still open (110 tickers checked).
 
 series                       n  Brier model  Brier mkt   verdict  bets   P&L/ct
 KXBUNDESLIGABTTS            22       0.2696     0.2510    market     0        -
@@ -12,15 +12,15 @@ KXBUNDESLIGATOTAL          132       0.1950     0.1686    market     0        -
 KXEFLCHAMPIONSHIPBTTS       49       0.2427     0.2446     model     0        -
 KXEFLCHAMPIONSHIPGAME      147       0.2159     0.2164     model     0        -
 KXEFLCHAMPIONSHIPTOTAL     294       0.1376     0.1329    market     0        -
-KXEPLBTTS                   29       0.2505     0.2428    market     0        -
-KXEPLGAME                   87       0.2320     0.2249    market     0        -
-KXEPLTOTAL                 174       0.1456     0.1412    market     0        -
+KXEPLBTTS                   37       0.2504     0.2402    market     0        -
+KXEPLGAME                  111       0.2164     0.2128    market     0        -
+KXEPLTOTAL                 222       0.1362     0.1328    market     0        -
 KXEREDIVISIEBTTS            22       0.2029     0.1791    market     0        -
 KXEREDIVISIEGAME            66       0.2165     0.2054    market     0        -
 KXEREDIVISIETOTAL          132       0.1711     0.1596    market     0        -
-KXLALIGABTTS                28       0.2202     0.2262     model     0        -
-KXLALIGAGAME                84       0.1913     0.1846    market     0        -
-KXLALIGATOTAL              168       0.1491     0.1490    market     0        -
+KXLALIGABTTS                30       0.2204     0.2298     model     0        -
+KXLALIGAGAME                90       0.1847     0.1754    market     0        -
+KXLALIGATOTAL              180       0.1454     0.1442    market     0        -
 KXLIGAPORTUGALBTTS          14       0.2556     0.2437    market     0        -
 KXLIGAPORTUGALGAME          42       0.1809     0.1620    market     0        -
 KXLIGAPORTUGALTOTAL         84       0.1326     0.1321    market     0        -
@@ -39,15 +39,15 @@ KXBUNDESLIGATOTAL           132  -1.056   0.379        0.000
 KXEFLCHAMPIONSHIPBTTS        49   0.716   1.060        0.000
 KXEFLCHAMPIONSHIPGAME       147   0.538   0.486        0.000
 KXEFLCHAMPIONSHIPTOTAL      294  -0.085   0.334        0.000
-KXEPLBTTS                    29  -0.577   1.553        0.000
-KXEPLGAME                    87  -0.893   1.007        0.000
-KXEPLTOTAL                  174  -0.736   0.673        0.000
+KXEPLBTTS                    37  -0.998   1.394        0.000
+KXEPLGAME                   111  -0.246   0.888        0.000
+KXEPLTOTAL                  222  -0.516   0.604        0.000
 KXEREDIVISIEBTTS             22  -4.259   1.600        0.000
 KXEREDIVISIEGAME             66  -1.372   1.022        0.000
 KXEREDIVISIETOTAL           132  -1.656   0.662        0.000
-KXLALIGABTTS                 28   1.142   1.326        0.000
-KXLALIGAGAME                 84  -0.392   0.772        0.000
-KXLALIGATOTAL               168   0.496   0.415        0.000
+KXLALIGABTTS                 30   1.475   1.250        0.000
+KXLALIGAGAME                 90  -0.660   0.695        0.000
+KXLALIGATOTAL               180   0.401   0.372        0.000
 KXLIGAPORTUGALBTTS           14  -2.076   2.790        0.000
 KXLIGAPORTUGALGAME           42  -1.789   0.937        0.000
 KXLIGAPORTUGALTOTAL          84   0.350   0.995        0.000
