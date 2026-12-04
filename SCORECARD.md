@@ -1,9 +1,9 @@
 # Shadow scorecard
 
-Updated 2026-12-03 10:01 UTC. **UNVALIDATED MODEL — TRADE SMALL**
+Updated 2026-12-04 10:01 UTC. **UNVALIDATED MODEL — TRADE SMALL**
 
 ```
-Settled 100 markets, 10 still open (110 tickers checked).
+Settled 10 markets, 0 still open (10 tickers checked).
 
 series                       n  Brier model  Brier mkt   verdict  bets   P&L/ct
 KXBUNDESLIGABTTS            22       0.2696     0.2510    market     0        -
@@ -12,9 +12,9 @@ KXBUNDESLIGATOTAL          132       0.1950     0.1686    market     0        -
 KXEFLCHAMPIONSHIPBTTS       49       0.2427     0.2446     model     0        -
 KXEFLCHAMPIONSHIPGAME      147       0.2159     0.2164     model     0        -
 KXEFLCHAMPIONSHIPTOTAL     294       0.1376     0.1329    market     0        -
-KXEPLBTTS                   37       0.2504     0.2402    market     0        -
-KXEPLGAME                  111       0.2164     0.2128    market     0        -
-KXEPLTOTAL                 222       0.1362     0.1328    market     0        -
+KXEPLBTTS                   38       0.2487     0.2399    market     0        -
+KXEPLGAME                  114       0.2183     0.2150    market     0        -
+KXEPLTOTAL                 228       0.1347     0.1312    market     0        -
 KXEREDIVISIEBTTS            22       0.2029     0.1791    market     0        -
 KXEREDIVISIEGAME            66       0.2165     0.2054    market     0        -
 KXEREDIVISIETOTAL          132       0.1711     0.1596    market     0        -
@@ -39,9 +39,9 @@ KXBUNDESLIGATOTAL           132  -1.056   0.379        0.000
 KXEFLCHAMPIONSHIPBTTS        49   0.716   1.060        0.000
 KXEFLCHAMPIONSHIPGAME       147   0.538   0.486        0.000
 KXEFLCHAMPIONSHIPTOTAL      294  -0.085   0.334        0.000
-KXEPLBTTS                    37  -0.998   1.394        0.000
-KXEPLGAME                   111  -0.246   0.888        0.000
-KXEPLTOTAL                  222  -0.516   0.604        0.000
+KXEPLBTTS                    38  -0.821   1.385        0.000
+KXEPLGAME                   114  -0.171   0.876        0.000
+KXEPLTOTAL                  228  -0.582   0.597        0.000
 KXEREDIVISIEBTTS             22  -4.259   1.600        0.000
 KXEREDIVISIEGAME             66  -1.372   1.022        0.000
 KXEREDIVISIETOTAL           132  -1.656   0.662        0.000
