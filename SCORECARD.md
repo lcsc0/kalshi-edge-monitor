@@ -1,9 +1,9 @@
 # Shadow scorecard
 
-Updated 2026-12-04 10:01 UTC. **UNVALIDATED MODEL — TRADE SMALL**
+Updated 2026-12-05 10:01 UTC. **UNVALIDATED MODEL — TRADE SMALL**
 
 ```
-Settled 10 markets, 0 still open (10 tickers checked).
+Settled 0 markets, 680 still open (680 tickers checked).
 
 series                       n  Brier model  Brier mkt   verdict  bets   P&L/ct
 KXBUNDESLIGABTTS            22       0.2696     0.2510    market     0        -
