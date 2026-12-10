@@ -1,17 +1,17 @@
 # Shadow scorecard
 
-Updated 2026-12-09 10:00 UTC. **UNVALIDATED MODEL — TRADE SMALL**
+Updated 2026-12-10 10:00 UTC. **UNVALIDATED MODEL — TRADE SMALL**
 
 ```
-Settled 0 markets, 50 still open (50 tickers checked).
+Settled 40 markets, 10 still open (50 tickers checked).
 
 series                       n  Brier model  Brier mkt   verdict  bets   P&L/ct
 KXBUNDESLIGABTTS            30       0.2457     0.2359    market     0        -
 KXBUNDESLIGAGAME            90       0.1821     0.1736    market     0        -
 KXBUNDESLIGATOTAL          180       0.1742     0.1565    market     0        -
-KXEFLCHAMPIONSHIPBTTS       60       0.2409     0.2366    market     0        -
-KXEFLCHAMPIONSHIPGAME      180       0.2160     0.2181     model     0        -
-KXEFLCHAMPIONSHIPTOTAL     360       0.1402     0.1343    market     0        -
+KXEFLCHAMPIONSHIPBTTS       64       0.2397     0.2368    market     0        -
+KXEFLCHAMPIONSHIPGAME      192       0.2180     0.2202     model     0        -
+KXEFLCHAMPIONSHIPTOTAL     384       0.1368     0.1316    market     0        -
 KXEPLBTTS                   48       0.2467     0.2387    market     0        -
 KXEPLGAME                  144       0.2269     0.2237    market     0        -
 KXEPLTOTAL                 288       0.1376     0.1332    market     0        -
@@ -36,9 +36,9 @@ series                        n   w_hat      se  weight used
 KXBUNDESLIGABTTS             30  -0.075   0.976        0.000
 KXBUNDESLIGAGAME             90  -0.704   0.736        0.000
 KXBUNDESLIGATOTAL           180  -0.779   0.351        0.000
-KXEFLCHAMPIONSHIPBTTS        60   0.053   0.914        0.000
-KXEFLCHAMPIONSHIPGAME       180   0.668   0.442        0.000
-KXEFLCHAMPIONSHIPTOTAL      360  -0.191   0.295        0.000
+KXEFLCHAMPIONSHIPBTTS        64   0.191   0.908        0.000
+KXEFLCHAMPIONSHIPGAME       192   0.681   0.431        0.000
+KXEFLCHAMPIONSHIPTOTAL      384  -0.135   0.289        0.000
 KXEPLBTTS                    48  -0.783   1.274        0.000
 KXEPLGAME                   144  -0.195   0.824        0.000
 KXEPLTOTAL                  288  -0.997   0.559        0.000
