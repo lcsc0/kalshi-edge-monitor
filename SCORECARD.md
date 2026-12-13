@@ -1,61 +1,61 @@
 # Shadow scorecard
 
-Updated 2026-12-12 10:01 UTC. **UNVALIDATED MODEL — TRADE SMALL**
+Updated 2026-12-13 10:01 UTC. **UNVALIDATED MODEL — TRADE SMALL**
 
 ```
-Settled 0 markets, 689 still open (689 tickers checked).
+Settled 349 markets, 340 still open (689 tickers checked).
 
 series                       n  Brier model  Brier mkt   verdict  bets   P&L/ct
-KXBUNDESLIGABTTS            30       0.2457     0.2359    market     0        -
-KXBUNDESLIGAGAME            90       0.1821     0.1736    market     0        -
-KXBUNDESLIGATOTAL          180       0.1742     0.1565    market     0        -
-KXEFLCHAMPIONSHIPBTTS       64       0.2397     0.2368    market     0        -
-KXEFLCHAMPIONSHIPGAME      192       0.2180     0.2202     model     0        -
-KXEFLCHAMPIONSHIPTOTAL     384       0.1368     0.1316    market     0        -
-KXEPLBTTS                   48       0.2467     0.2387    market     0        -
-KXEPLGAME                  144       0.2269     0.2237    market     0        -
-KXEPLTOTAL                 288       0.1376     0.1332    market     0        -
-KXEREDIVISIEBTTS            28       0.2140     0.2017    market     0        -
-KXEREDIVISIEGAME            84       0.2136     0.2048    market     0        -
-KXEREDIVISIETOTAL          168       0.1654     0.1573    market     0        -
-KXLALIGABTTS                39       0.2154     0.2196     model     0        -
-KXLALIGAGAME               117       0.1828     0.1770    market     0        -
-KXLALIGATOTAL              234       0.1488     0.1461    market     0        -
-KXLIGAPORTUGALBTTS          21       0.2647     0.2495    market     0        -
-KXLIGAPORTUGALGAME          63       0.1826     0.1657    market     0        -
-KXLIGAPORTUGALTOTAL        126       0.1685     0.1634    market     0        -
-KXLIGUE1BTTS                27       0.2554     0.2530    market     0        -
-KXLIGUE1GAME                81       0.1994     0.1980    market     0        -
-KXLIGUE1TOTAL              162       0.1497     0.1420    market     0        -
-KXSERIEABTTS                39       0.2436     0.2569     model     0        -
-KXSERIEAGAME               117       0.1823     0.1774    market     0        -
-KXSERIEATOTAL              234       0.1435     0.1416    market     0        -
+KXBUNDESLIGABTTS            35       0.2321     0.2180    market     0        -
+KXBUNDESLIGAGAME           105       0.1836     0.1756    market     0        -
+KXBUNDESLIGATOTAL          210       0.1725     0.1550    market     0        -
+KXEFLCHAMPIONSHIPBTTS       74       0.2403     0.2364    market     0        -
+KXEFLCHAMPIONSHIPGAME      222       0.2167     0.2151    market     0        -
+KXEFLCHAMPIONSHIPTOTAL     444       0.1356     0.1297    market     0        -
+KXEPLBTTS                   52       0.2506     0.2438    market     0        -
+KXEPLGAME                  156       0.2294     0.2245    market     0        -
+KXEPLTOTAL                 312       0.1424     0.1379    market     0        -
+KXEREDIVISIEBTTS            31       0.2282     0.2180    market     0        -
+KXEREDIVISIEGAME            93       0.2085     0.1979    market     0        -
+KXEREDIVISIETOTAL          186       0.1607     0.1534    market     0        -
+KXLALIGABTTS                43       0.2143     0.2230     model     0        -
+KXLALIGAGAME               129       0.1837     0.1776    market     0        -
+KXLALIGATOTAL              257       0.1555     0.1532    market     0        -
+KXLIGAPORTUGALBTTS          22       0.2640     0.2517    market     0        -
+KXLIGAPORTUGALGAME          66       0.1834     0.1674    market     0        -
+KXLIGAPORTUGALTOTAL        132       0.1635     0.1588    market     0        -
+KXLIGUE1BTTS                32       0.2586     0.2590     model     0        -
+KXLIGUE1GAME                96       0.2041     0.2021    market     0        -
+KXLIGUE1TOTAL              192       0.1446     0.1388    market     0        -
+KXSERIEABTTS                42       0.2432     0.2587     model     0        -
+KXSERIEAGAME               126       0.1827     0.1773    market     0        -
+KXSERIEATOTAL              252       0.1438     0.1433    market     0        -
 
 Blend weights (model vs market):
 series                        n   w_hat      se  weight used
-KXBUNDESLIGABTTS             30  -0.075   0.976        0.000
-KXBUNDESLIGAGAME             90  -0.704   0.736        0.000
-KXBUNDESLIGATOTAL           180  -0.779   0.351        0.000
-KXEFLCHAMPIONSHIPBTTS        64   0.191   0.908        0.000
-KXEFLCHAMPIONSHIPGAME       192   0.681   0.431        0.000
-KXEFLCHAMPIONSHIPTOTAL      384  -0.135   0.289        0.000
-KXEPLBTTS                    48  -0.783   1.274        0.000
-KXEPLGAME                   144  -0.195   0.824        0.000
-KXEPLTOTAL                  288  -0.997   0.559        0.000
-KXEREDIVISIEBTTS             28  -2.131   1.738        0.000
-KXEREDIVISIEGAME             84  -1.130   0.949        0.000
-KXEREDIVISIETOTAL           168  -1.043   0.594        0.000
-KXLALIGABTTS                 39   0.931   1.080        0.000
-KXLALIGAGAME                117  -0.298   0.643        0.000
-KXLALIGATOTAL               234   0.251   0.336        0.000
-KXLIGAPORTUGALBTTS           21  -2.734   2.226        0.000
-KXLIGAPORTUGALGAME           63  -1.731   0.811        0.000
-KXLIGAPORTUGALTOTAL         126  -0.766   0.798        0.000
-KXLIGUE1BTTS                 27   0.027   1.935        0.000
-KXLIGUE1GAME                 81   0.198   1.020        0.000
-KXLIGUE1TOTAL               162  -0.855   0.554        0.000
-KXSERIEABTTS                 39   1.571   1.008        0.000
-KXSERIEAGAME                117  -0.227   0.675        0.000
-KXSERIEATOTAL               234   0.299   0.352        0.000
+KXBUNDESLIGABTTS             35  -0.382   0.894        0.000
+KXBUNDESLIGAGAME            105  -0.687   0.706        0.000
+KXBUNDESLIGATOTAL           210  -0.851   0.333        0.000
+KXEFLCHAMPIONSHIPBTTS        74   0.056   0.859        0.000
+KXEFLCHAMPIONSHIPGAME       222   0.377   0.392        0.000
+KXEFLCHAMPIONSHIPTOTAL      444  -0.198   0.263        0.000
+KXEPLBTTS                    52  -0.631   1.260        0.000
+KXEPLGAME                   156  -0.522   0.775        0.000
+KXEPLTOTAL                  312  -1.130   0.560        0.000
+KXEREDIVISIEBTTS             31  -1.876   1.809        0.000
+KXEREDIVISIEGAME             93  -1.414   0.868        0.000
+KXEREDIVISIETOTAL           186  -0.941   0.569        0.000
+KXLALIGABTTS                 43   1.366   1.007        0.000
+KXLALIGAGAME                129  -0.367   0.631        0.000
+KXLALIGATOTAL               257   0.282   0.334        0.000
+KXLIGAPORTUGALBTTS           22  -2.147   2.221        0.000
+KXLIGAPORTUGALGAME           66  -1.717   0.816        0.000
+KXLIGAPORTUGALTOTAL         132  -0.692   0.783        0.000
+KXLIGUE1BTTS                 32   0.574   1.743        0.000
+KXLIGUE1GAME                 96   0.034   0.988        0.000
+KXLIGUE1TOTAL               192  -0.559   0.516        0.000
+KXSERIEABTTS                 42   1.741   0.970        0.000
+KXSERIEAGAME                126  -0.252   0.630        0.000
+KXSERIEATOTAL               252   0.445   0.347        0.000
 
 ```
