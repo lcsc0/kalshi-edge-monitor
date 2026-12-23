@@ -1,6 +1,6 @@
 # Shadow scorecard
 
-Updated 2026-12-22 10:03 UTC. **UNVALIDATED MODEL — TRADE SMALL**
+Updated 2026-12-23 10:00 UTC. **UNVALIDATED MODEL — TRADE SMALL**
 
 ```
 Settled 0 markets, 10 still open (10 tickers checked).
