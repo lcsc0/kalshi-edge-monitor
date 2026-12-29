@@ -1,9 +1,9 @@
 # Shadow scorecard
 
-Updated 2026-12-28 10:04 UTC. **UNVALIDATED MODEL — TRADE SMALL**
+Updated 2026-12-29 10:00 UTC. **UNVALIDATED MODEL — TRADE SMALL**
 
 ```
-Settled 0 markets, 20 still open (20 tickers checked).
+Settled 10 markets, 10 still open (20 tickers checked).
 
 series                       n  Brier model  Brier mkt   verdict  bets   P&L/ct
 KXBUNDESLIGABTTS            46       0.2248     0.2127    market     0        -
@@ -21,9 +21,9 @@ KXEREDIVISIETOTAL          258       0.1741     0.1701    market     0        -
 KXLALIGABTTS                58       0.2257     0.2309     model     0        -
 KXLALIGAGAME               174       0.1757     0.1679    market     0        -
 KXLALIGATOTAL              347       0.1408     0.1389    market     0        -
-KXLIGAPORTUGALBTTS          33       0.2673     0.2563    market     0        -
-KXLIGAPORTUGALGAME          99       0.1749     0.1606    market     0        -
-KXLIGAPORTUGALTOTAL        198       0.1674     0.1580    market     0        -
+KXLIGAPORTUGALBTTS          34       0.2711     0.2595    market     0        -
+KXLIGAPORTUGALGAME         102       0.1704     0.1561    market     0        -
+KXLIGAPORTUGALTOTAL        204       0.1659     0.1557    market     0        -
 KXLIGUE1BTTS                34       0.2539     0.2552     model     0        -
 KXLIGUE1GAME               102       0.2067     0.2049    market     0        -
 KXLIGUE1TOTAL              204       0.1396     0.1342    market     0        -
@@ -48,9 +48,9 @@ KXEREDIVISIETOTAL           258  -0.454   0.561        0.000
 KXLALIGABTTS                 58   1.032   0.905        0.000
 KXLALIGAGAME                174  -0.640   0.528        0.000
 KXLALIGATOTAL               347   0.326   0.270        0.000
-KXLIGAPORTUGALBTTS           33  -2.053   1.897        0.000
-KXLIGAPORTUGALGAME           99  -1.764   0.697        0.000
-KXLIGAPORTUGALTOTAL         198  -1.735   0.607        0.000
+KXLIGAPORTUGALBTTS           34  -2.243   1.895        0.000
+KXLIGAPORTUGALGAME          102  -1.742   0.672        0.000
+KXLIGAPORTUGALTOTAL         204  -1.644   0.555        0.000
 KXLIGUE1BTTS                 34   0.740   1.708        0.000
 KXLIGUE1GAME                102   0.093   0.972        0.000
 KXLIGUE1TOTAL               204  -0.519   0.497        0.000
